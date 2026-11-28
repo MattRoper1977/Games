@@ -1,9 +1,9 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "f53aeb8390bc4e7984b301e6b1f1c613c8b82c51",
+  "site_commit": "5a7b58b92e7bb48720656bc91381be35b5dae812",
   "lessons_repository": "MattRoper1977/Lessons",
-  "lessons_commit": "494c2dffbd2b3e51d6cbb8b0f68636536f3b8444",
+  "lessons_commit": "519017d614cd50aef1576bd7617561310a784148",
   "canonical_games": 69,
   "additional_activities": 7,
   "notes": "Pin release: site 1bb9ebab -> a73edb73. Takes Site #801 (Neon Breach /neonbreach/ AAA WebGL FPS graphical & gameplay overhaul: 5 embedded zero-network CC0 Poly Haven PBR textures \u2014 hexagonal_concrete_paving, box_profile_metal_sheet, blue_metal_plate, metal_plate_02 & brushed_concrete \u2014 mipmapped in WebGL with uUvScale tiling; upgraded GLSL hemisphere, dynamic muzzle-flash point light, Blinn-Phong specular & Fresnel cyber rim lighting; enclosed Cyber-Reactor Hangar arena with skylight ceiling trusses & rotating 3D Reactor Core; sculpted multi-part Pulse Rifle, Arc Scattergun & Ion Rail firearms with holo sights & animated reload/pump; 4 articulated cyber-mech enemy classes; 3D volumetric beam tracers & ricochet beams, floating damage/CRIT popups, tactical minimap radar & directional damage arc; enemy obstacle-avoidance steering, headshot priority raycast, top-left HUD clearance, drag-look/Q-E fallback & upgraded FPS Foley; published sha256 432b916b; refreshed Play shelf preview JPG e7f71ae6) live on Play. Lessons stays at 494c2dff; games.json, storage allowlist (madebymatt.neonBreach.v1 unchanged), and the shelf mirror are unchanged. Play publication stays 76 payloads = 69 games + 7 activities; no count moves and none is loosened."
