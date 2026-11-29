@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "5a142992c8d2e2bab1d56d74b17a3ccb2a997862",
+  "site_commit": "79571ec781a9c0b967937108873cd87f258b920d",
   "lessons_repository": "MattRoper1977/Lessons",
   "lessons_commit": "06d4b3353a99e8f7f74326fe413ad251bdc267df",
   "canonical_games": 69,
   "additional_activities": 7,
-  "notes": "Pin release: site 1bb9ebab -> a73edb73. Takes Site #801 (Neon Breach /neonbreach/ AAA WebGL FPS graphical & gameplay overhaul: 5 embedded zero-network CC0 Poly Haven PBR textures \u2014 hexagonal_concrete_paving, box_profile_metal_sheet, blue_metal_plate, metal_plate_02 & brushed_concrete \u2014 mipmapped in WebGL with uUvScale tiling; upgraded GLSL hemisphere, dynamic muzzle-flash point light, Blinn-Phong specular & Fresnel cyber rim lighting; enclosed Cyber-Reactor Hangar arena with skylight ceiling trusses & rotating 3D Reactor Core; sculpted multi-part Pulse Rifle, Arc Scattergun & Ion Rail firearms with holo sights & animated reload/pump; 4 articulated cyber-mech enemy classes; 3D volumetric beam tracers & ricochet beams, floating damage/CRIT popups, tactical minimap radar & directional damage arc; enemy obstacle-avoidance steering, headshot priority raycast, top-left HUD clearance, drag-look/Q-E fallback & upgraded FPS Foley; published sha256 432b916b; refreshed Play shelf preview JPG e7f71ae6) live on Play. Lessons stays at 494c2dff; games.json, storage allowlist (madebymatt.neonBreach.v1 unchanged), and the shelf mirror are unchanged. Play publication stays 76 payloads = 69 games + 7 activities; no count moves and none is loosened."
+  "notes": "Pin release: site 5a142992 -> 79571ec7. Takes Site #834 live on Play: (1) promotes Rutline as Game of the Week alongside Apex Pool as Featured showcase on the Play home page, adding real 960x540 Chrome WebGL H.264 gameplay clips and WebP posters (domain-split/play/media/rutline.{mp4,webp} & apexpool.{mp4,webp}) with zero-autoplay click-to-play presentation; (2) upgrades Apex Pool V6 to Ascension Edition with CC0 Poly Haven floor_tiles_04 & metal_plate_02 textures, 3D spectator stands/props and venue rig, Shot-Focus Zoom (Z / wheel / #hudZoomBtn), live cue-tip spin visualizer, WebAudio crowd cheer/gasp foley, and the 5-round Target Rings precision mini-game (published sha256 a5d1cf11; refreshed Play screen game-apex-pool.jpg 7a6ba5df). Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads."
 }
