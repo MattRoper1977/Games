@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "79571ec781a9c0b967937108873cd87f258b920d",
+  "site_commit": "cbec8a6d9abdd35aef50cb9dfc990371ebe6c90f",
   "lessons_repository": "MattRoper1977/Lessons",
   "lessons_commit": "06d4b3353a99e8f7f74326fe413ad251bdc267df",
   "canonical_games": 69,
   "additional_activities": 7,
-  "notes": "Pin release: site 5a142992 -> 79571ec7. Takes Site #834 live on Play: (1) promotes Rutline as Game of the Week alongside Apex Pool as Featured showcase on the Play home page, adding real 960x540 Chrome WebGL H.264 gameplay clips and WebP posters (domain-split/play/media/rutline.{mp4,webp} & apexpool.{mp4,webp}) with zero-autoplay click-to-play presentation; (2) upgrades Apex Pool V6 to Ascension Edition with CC0 Poly Haven floor_tiles_04 & metal_plate_02 textures, 3D spectator stands/props and venue rig, Shot-Focus Zoom (Z / wheel / #hudZoomBtn), live cue-tip spin visualizer, WebAudio crowd cheer/gasp foley, and the 5-round Target Rings precision mini-game (published sha256 a5d1cf11; refreshed Play screen game-apex-pool.jpg 7a6ba5df). Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads."
+  "notes": "Pin release: site 79571ec7 -> cbec8a6d. Takes Site #835 live on Play: (1) upgrades Apex Kick (/apexkick/) Pro Free Kicks with referee 9.15m wall management, lying draught-excluder defender, keeper marshalling, four tactical routines (Direct + Dummy, Lay-Off Blast, Whipped Cross, and Teammate Cross #8 delivery + volley timing bar), and bottom-left Strike Contact / Spin Bias football pad (published sha256 88fd0cec; accepted clip apexkick-v10-4.{mp4,webp}); (2) replaces generic Rutline (/rutline/) touch joysticks with a Motocross Handlebar Cockpit (analog vertical Twist-Grip throttle, handlebar L/R steer pads + live needle or optional phone TILT steer toggle, front/rear brakes, clutch-kick, TUCK/WHEELIE rocker, kill switch, and dynamic NOS trigger; published sha256 4c7731c4; refreshed rutline.{mp4,webp} & game-rutline.jpg 3ddfe6f5). Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads."
 }
