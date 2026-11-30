@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "3f26f1b80f23a479026a5df1fe3b630b844752ae",
+  "site_commit": "39402233e209c8500b429ec6813e7ac93fc60f0f",
   "lessons_repository": "MattRoper1977/Lessons",
   "lessons_commit": "06d4b3353a99e8f7f74326fe413ad251bdc267df",
   "canonical_games": 69,
   "additional_activities": 7,
-  "notes": "Pin release: site cbec8a6d -> 3f26f1b8. Takes Site #765 live on Play: House Games (/housegames/) puts the weekly Cup seed bar first on the page and folds the V6 presentation line and the two honesty notes into a closed Technical notes panel near the foot (still readable, never removed; published sha256 e801e9d7; new reviewed source revision and recaptured game-housegames.jpg). Also carries Site #843 (Weekly Cup wording on House Games and World Stage) with the Play review recaptures (House Games, World Stage, Static; refreshed Apex Kick and Rutline clips, Emberwild and Lumins current clips and posters, media manifest). Other moves in the range are education-side admissions and lesson flights. games.json and the shelf mirror are unchanged; Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads; no count moves and none is loosened."
+  "notes": "Pin release: site 036f0ff8 -> 3940223b. Takes three Site merges live on Play. (1) #765 House Games (/housegames/): the weekly Cup seed bar is first on the page and the V6 presentation line and both honesty notes fold into a closed Technical notes panel near the foot (still readable, never removed; published sha256 e801e9d7; new reviewed source revision and recaptured game-housegames.jpg). (2) #768 Emberwild (/emberwild/) round 2 batch 7, with its new reviewed revision, accepted clip emberwild-r2-batch7-2026-11-30.{mp4,webp} and recaptured game-emberwild.jpg. (3) #848 the Play stats page (/stats/) is noindex, out of the sitemap, and has no owner-dashboard link. Other moves in the range are education-side. games.json and the shelf mirror are unchanged; Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads; no count moves and none is loosened."
 }
