@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "036f0ff8d2c1c1897ced19f2c6b6bd5fac10afdd",
+  "site_commit": "39402233e209c8500b429ec6813e7ac93fc60f0f",
   "lessons_repository": "MattRoper1977/Lessons",
   "lessons_commit": "06d4b3353a99e8f7f74326fe413ad251bdc267df",
   "canonical_games": 69,
   "additional_activities": 7,
-  "notes": "Pin release: site 79571ec7 -> cbec8a6d. Takes Site #835 live on Play: (1) upgrades Apex Kick (/apexkick/) Pro Free Kicks with referee 9.15m wall management, lying draught-excluder defender, keeper marshalling, four tactical routines (Direct + Dummy, Lay-Off Blast, Whipped Cross, and Teammate Cross #8 delivery + volley timing bar), and bottom-left Strike Contact / Spin Bias football pad (published sha256 88fd0cec; accepted clip apexkick-v10-4.{mp4,webp}); (2) replaces generic Rutline (/rutline/) touch joysticks with a Motocross Handlebar Cockpit (analog vertical Twist-Grip throttle, handlebar L/R steer pads + live needle or optional phone TILT steer toggle, front/rear brakes, clutch-kick, TUCK/WHEELIE rocker, kill switch, and dynamic NOS trigger; published sha256 4c7731c4; refreshed rutline.{mp4,webp} & game-rutline.jpg 3ddfe6f5). Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads."
+  "notes": "Pin release: site 036f0ff8 -> 3940223b. Takes three Site merges live on Play. (1) #765 House Games (/housegames/): the weekly Cup seed bar is first on the page and the V6 presentation line and both honesty notes fold into a closed Technical notes panel near the foot (still readable, never removed; published sha256 e801e9d7; new reviewed source revision and recaptured game-housegames.jpg). (2) #768 Emberwild (/emberwild/) round 2 batch 7, with its new reviewed revision, accepted clip emberwild-r2-batch7-2026-11-30.{mp4,webp} and recaptured game-emberwild.jpg. (3) #848 the Play stats page (/stats/) is noindex, out of the sitemap, and has no owner-dashboard link. Other moves in the range are education-side. games.json and the shelf mirror are unchanged; Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads; no count moves and none is loosened."
 }
