@@ -2,7 +2,7 @@
 // This exact reviewed workflow permits deploy and verify-published only after
 // a main push or an explicit publish dispatch. Its PR build cannot deploy.
 // Any workflow change requires a fresh review before this exception can apply.
-const PUBLICATION_POLICY_SHA = 'c89ad3975705900ba3273c7b3aca91602f5872ed';
+const PUBLICATION_POLICY_SHA = '08234a56425d0be39aeda57d1ac3a205dce208ff';
 const POST_MERGE_JOBS = ['deploy', 'verify-published'];
 function publicationRunId(run, context = {}) {
   if (!/^[^/]+\/[^/]+$/.test(context.repository || '') ||
