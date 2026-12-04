@@ -207,6 +207,39 @@ jobs:
           python domain-split/play/prepare.py --lessons ../Lessons --output .play-review/output
           npm install --no-save --no-package-lock playwright@1.55.0
           npx playwright install --with-deps chrome
+      # The deploy job returns as soon as Pages accepts the artifact, but the edge keeps
+      # each URL for the Cache-Control max-age it was served with (600 s on Pages). A check
+      # that starts at once can read the previous publication's bytes. That is what turned
+      # run 46505743619 red on 30 Nov: the neonbreach cover and one card picture were read
+      # from the old tree, and the same tuple passes the unchanged check once the edge has
+      # turned over. Nothing is relaxed here. The origin must first serve this run's built
+      # front page byte for byte (cache-busted, red after 15 minutes). The job then waits
+      # out the advertised max-age so that every edge copy the check reads is this tree.
+      - name: Wait until the origin and every edge copy serve the deployed tree
+        working-directory: .sources/Site
+        run: |
+          python - <<'PY'
+          import hashlib, re, time, urllib.request
+          base = 'https://www.madebymatt-play.uk/'
+          want = hashlib.sha256(open('.play-review/output/games/index.html', 'rb').read()).hexdigest()
+          deadline, seen, cache = time.time() + 900, '', ''
+          while True:
+              req = urllib.request.Request(base + '?edge-wait=' + str(time.time_ns()), headers={'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      seen, cache = hashlib.sha256(r.read()).hexdigest(), r.headers.get('Cache-Control', '')
+              except OSError as e:
+                  seen = 'error ' + str(e)
+              if seen == want:
+                  break
+              if time.time() > deadline:
+                  raise SystemExit(f'origin never served this build: front page {seen[:12]}, built {want[:12]}')
+              time.sleep(15)
+          m = re.search(r'max-age=(\d+)', cache)
+          wait = (int(m.group(1)) if m else 600) + 30
+          print(f'origin serves this build (front page {want[:12]}); waiting {wait}s for every edge copy to turn over')
+          time.sleep(wait)
+          PY
       - name: Verify published phone and desktop discovery, previews and retained game payloads
         working-directory: .sources/Site
         env:
