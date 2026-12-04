@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "dd8e9b64afd0870ca6b3173e390b7b8afadffd17",
+  "site_commit": "b8cd358dc92806b485cfc4738d3e5cf56973fdc3",
   "lessons_repository": "MattRoper1977/Lessons",
-  "lessons_commit": "06d4b3353a99e8f7f74326fe413ad251bdc267df",
-  "canonical_games": 69,
+  "lessons_commit": "f717cc8c5d5423e0143504ac42b2074fac1af408",
+  "canonical_games": 70,
   "additional_activities": 7,
-  "notes": "Pin release: site 036f0ff8 -> 3940223b. Takes three Site merges live on Play. (1) #765 House Games (/housegames/): the weekly Cup seed bar is first on the page and the V6 presentation line and both honesty notes fold into a closed Technical notes panel near the foot (still readable, never removed; published sha256 e801e9d7; new reviewed source revision and recaptured game-housegames.jpg). (2) #768 Emberwild (/emberwild/) round 2 batch 7, with its new reviewed revision, accepted clip emberwild-r2-batch7-2026-11-30.{mp4,webp} and recaptured game-emberwild.jpg. (3) #848 the Play stats page (/stats/) is noindex, out of the sitemap, and has no owner-dashboard link. Other moves in the range are education-side. games.json and the shelf mirror are unchanged; Lessons stays at 06d4b335; canonical count stays 69 games + 7 activities = 76 payloads; no count moves and none is loosened."
+  "notes": "Pin release: site dd8e9b64 -> b8cd358d, lessons 06d4b335 -> f717cc8c. Takes Site #885 live on Play: Glasswing Manor, the 70th game, a 3D detective mystery at /glasswingmanor/ with its own card, storage key and records; the NEW shelf marker moves to it from Rutline. Lessons moves to #1032 so the Wrecking Crew AAA upgrade (#1030, title credit Made by Matt, lean drawing on software GPUs) is served from its reviewed source revision. games.json is the shelf the pinned build emits, byte for byte. Counts move 69 -> 70 games, 76 -> 77 payloads; 7 activities unchanged; none is loosened. The publication workflow also waits for the origin and edge to serve this build before the live check (carried from #216)."
 }

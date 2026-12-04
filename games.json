@@ -1883,7 +1883,7 @@
     },
     {
       "icon": "🏍️",
-      "title": "NEW · Rutline",
+      "title": "Rutline",
       "desc": "Ride a dirt bike around an open valley with a motocross park, forest trails, a quarry and a small town. Follow the eight-chapter Trail Crew story, try time trials, deliveries, a hill-climb and Park Patrol tag chases, and find hidden parts to fit in the workshop garage. Rider Assist is on by default, so a rough landing is a wobble and not a crash, and every job can be retried or skipped. Offline, single file, no account.",
       "href": "/rutline/",
       "tag": "Sandbox",
@@ -1901,6 +1901,33 @@
       "controls": [
         "touch",
         "keyboard"
+      ],
+      "session_band": "unstated",
+      "classroom_facets": [
+        "solo"
+      ]
+    },
+    {
+      "icon": "🔍",
+      "title": "NEW · Glasswing Manor",
+      "desc": "Explore a moonlit Victorian estate in 3D with a brass flashlight and 365nm UV forensic lamp to uncover hidden evidence. Cross-examine five suspects to catch contradictions, connect clues with crimson thread on your detective corkboard, and present the culprit in the parlour across three handcrafted cases plus daily and seeded mysteries. Offline, single file, no account.",
+      "href": "/glasswingmanor/",
+      "tag": "Whodunnit",
+      "hue": "#D4A64A",
+      "featured": false,
+      "hero": false,
+      "art": "/assets/cards/glasswingmanor.svg",
+      "sub_genre": "3D detective mystery",
+      "pitch": "Sweep the manor under UV light, break alibis, pin the red strings.",
+      "what_you_do": [
+        "Walk the six 3D manor rooms with a flashlight and 365nm UV lamp to uncover clues.",
+        "Question suspects across topics and present physical evidence to break contradictions.",
+        "Link related clues on the crimson-thread corkboard and accuse the culprit in the parlour."
+      ],
+      "controls": [
+        "touch",
+        "keyboard",
+        "mouse"
       ],
       "session_band": "unstated",
       "classroom_facets": [
