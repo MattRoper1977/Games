@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "0de344e9a0474f4bfccbc7042682dba6984b37ba",
+  "site_commit": "46927f6cb84a53dacb7de3939f9ad98a9d472b74",
   "lessons_repository": "MattRoper1977/Lessons",
   "lessons_commit": "f717cc8c5d5423e0143504ac42b2074fac1af408",
   "canonical_games": 70,
   "additional_activities": 7,
-  "notes": "Pin release: site dd8e9b64 -> b8cd358d, lessons 06d4b335 -> f717cc8c. Takes Site #885 live on Play: Glasswing Manor, the 70th game, a 3D detective mystery at /glasswingmanor/ with its own card, storage key and records; the NEW shelf marker moves to it from Rutline. Lessons moves to #1032 so the Wrecking Crew AAA upgrade (#1030, title credit Made by Matt, lean drawing on software GPUs) is served from its reviewed source revision. games.json is the shelf the pinned build emits, byte for byte. Counts move 69 -> 70 games, 76 -> 77 payloads; 7 activities unchanged; none is loosened. The publication workflow also waits for the origin and edge to serve this build before the live check (carried from #216)."
+  "notes": "Pin release: site 0de344e9 -> 46927f6c (lessons f717cc8c unchanged). Publishes upgraded Rutline (/rutline/) with 30-bike 3D workshop garage and live dyno, refined motorcycle counter-steering and suspension physics, upgraded surface materials and panoramic sky lighting, and 16 side quests with interactive valley map."
 }
