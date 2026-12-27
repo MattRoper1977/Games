@@ -1,10 +1,10 @@
 {
   "domain": "madebymatt-play.uk",
   "site_repository": "MattRoper1977/mattroper1977.github.io",
-  "site_commit": "f293c9579b9af53ee79de6d6888d119d7bd57a08",
+  "site_commit": "724932cc6e0c1f8216bed0860960eea6a904b06b",
   "lessons_repository": "MattRoper1977/Lessons",
-  "lessons_commit": "09e99a9912e876cbbd083577373d2f88381a553e",
+  "lessons_commit": "f73157a258c618a6bad29d42630355ce2771ddcc",
   "canonical_games": 70,
   "additional_activities": 7,
-  "notes": "Pin release: site de3e1bfe -> 80ad1563 and lessons f717cc8c -> 5d61d5fe, moved together. Publishes the repairs found by playing every Play game: 21 Site games (Site #1022) and 19 Lessons games (Lessons #1177), with their new shelf pictures and clips. No game is added or removed."
+  "notes": "Paired release of Site #1075 and Lessons #1203. Larger phone labels in thirteen games and wrapped stage chips in Grapple. No game added or removed."
 }
